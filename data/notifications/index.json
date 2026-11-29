@@ -1,5 +1,15 @@
 {
-  "announcements": [],
+  "announcements": [
+    {
+      "header": "Dummy Announcement",
+      "text": "This is a dummy announcement notification.",
+      "footer": ":)",
+      "timestamp": "1795980183430",
+      "type": "online",
+      "dismissable": true,
+      "id": "dummy-announcement-4"
+    }
+  ],
   "news": [
     {
       "header": "Dummy News",
