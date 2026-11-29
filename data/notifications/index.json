@@ -1,29 +1,7 @@
 {
-  "announcements": [
-    {
-      "header": "Dummy Announcement",
-      "text": "This is a dummy announcement notification.",
-      "footer": ":)",
-      "timestamp": "1795980183430",
-      "type": "online",
-      "dismissable": true,
-      "id": "dummy-announcement-1"
-    }
-  ],
-  "news": [
-    {
-      "header": "Dummy News",
-      "text": "This is a dummy news notification.",
-      "footer": ":)",
-      "timestamp": "1795980183430",
-      "type": "online",
-      "dismissable": true,
-      "id": "dummy-news-4"
-    }
-  ],
-  "warnings": [
-
-  ],
+  "announcements": [],
+  "news": [],
+  "warnings": [],
   "errors": [],
   "scheme": "26.11.27"
 }
