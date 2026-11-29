@@ -7,7 +7,7 @@
       "timestamp": "1795980183430",
       "type": "online",
       "dismissable": true,
-      "id": "1"
+      "id": "a1"
     }
   ],
   "news": [
@@ -18,7 +18,7 @@
       "timestamp": "1795980184430",
       "type": "online",
       "dismissable": true,
-      "id": "2"
+      "id": "n1"
     }
   ],
   "warnings": [
@@ -29,8 +29,10 @@
       "timestamp": "1795980185430",
       "type": "online",
       "dismissable": true,
-      "id": "3"
-    },
+      "id": "w1"
+    }
+  ],
+  "errors": [
     {
       "header": "Dummy Error",
       "text": "This is a dummy error notification.",
@@ -38,9 +40,8 @@
       "timestamp": "1795980186430",
       "type": "online",
       "dismissable": true,
-      "id": "4"
+      "id": "e1"
     }
   ],
-  "errors": [],
   "scheme": "26.11.27"
 }
