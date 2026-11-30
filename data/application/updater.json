@@ -4,13 +4,13 @@
     "unstable"
   ],
   "stable": {
-    "latest": "1796013626233"
+    "latest": "1796013626232"
   },
   "unstable": {
-    "latest": "1796013626233"
+    "latest": "1796013626232"
   },
   "versions": {
-    "1796013626233": {
+    "1796013626232": {
       "number": "4.0.4",
       "type": "alpha",
       "jar": "https://github.com/nerotvlive/nex-app/releases/download/v4.0.4/NEX_App-4.0.4.jar",
