@@ -23,10 +23,6 @@
       "jar": "https://github.com/nerotvlive/nex-app/releases/download/v4.0.3/NEX_App-4.0.3.jar",
       "exe-amd64": "https://github.com/nerotvlive/nex-app/releases/download/v4.0.3/Install.NEX_App-4.0.3-x86_64.exe",
       "wzip-amd64": "https://github.com/nerotvlive/nex-app/releases/download/v4.0.3/NEX_App-4.0.3-windows-x86_64.zip"
-    },
-    "list": [
-      "1796013626232",
-      "1796011929857"
-    ]
+    }
   }
 }
