@@ -1,47 +1,7 @@
 {
-  "announcements": [
-    {
-      "header": "Dummy Announcement",
-      "text": "This is a dummy announcement notification.",
-      "footer": ":)",
-      "timestamp": "1795980183430",
-      "type": "online",
-      "dismissable": true,
-      "id": "a1"
-    }
-  ],
-  "news": [
-    {
-      "header": "Dummy News",
-      "text": "This is a dummy news notification.",
-      "footer": ":)",
-      "timestamp": "1795980184430",
-      "type": "online",
-      "dismissable": true,
-      "id": "n1"
-    }
-  ],
-  "warnings": [
-    {
-      "header": "Dummy Warning",
-      "text": "This is a dummy warning notification.",
-      "footer": ":)",
-      "timestamp": "1795980185430",
-      "type": "online",
-      "dismissable": true,
-      "id": "w1"
-    }
-  ],
-  "errors": [
-    {
-      "header": "Dummy Error",
-      "text": "This is a dummy error notification.",
-      "footer": ":)",
-      "timestamp": "1795980186430",
-      "type": "online",
-      "dismissable": true,
-      "id": "e1"
-    }
-  ],
+  "announcements": [],
+  "news": [],
+  "warnings": [],
+  "errors": [],
   "scheme": "26.11.27"
 }
