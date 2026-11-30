@@ -4,18 +4,18 @@
     "unstable"
   ],
   "stable": {
-    "latest": "1795774337094"
+    "latest": "1796011929857"
   },
   "unstable": {
-    "latest": "1795774337094"
+    "latest": "1796011929857"
   },
   "versions": {
-    "1795774337094": {
-      "number": "4.0.2",
+    "1796011929857": {
+      "number": "4.0.3",
       "type": "alpha",
-      "jar": "https://github.com/nerotvlive/nex-app/releases/download/v4.0.2/NEX_App-4.0.2.jar",
-      "exe-amd64": "https://github.com/nerotvlive/nex-app/releases/download/v4.0.2/Install.NEX_App-4.0.2-x86_64.exe",
-      "msi-amd64": "https://github.com/nerotvlive/nex-app/releases/download/v4.0.2/Install.NEX_App-4.0.2-x86_64.msi"
+      "jar": "https://github.com/nerotvlive/nex-app/releases/download/v4.0.3/NEX_App-4.0.3.jar",
+      "exe-amd64": "https://github.com/nerotvlive/nex-app/releases/download/v4.0.3/Install.NEX_App-4.0.3-x86_64.exe",
+      "msi-amd64": "https://github.com/nerotvlive/nex-app/releases/download/v4.0.3/Install.NEX_App-4.0.3-x86_64.msi"
     }
   }
 }
