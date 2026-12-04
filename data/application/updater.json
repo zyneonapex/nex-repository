@@ -4,13 +4,13 @@
     "unstable"
   ],
   "stable": {
-    "latest": "1796397351126"
+    "latest": "2796397351126"
   },
   "unstable": {
-    "latest": "1796397351126"
+    "latest": "2796397351126"
   },
   "versions": {
-    "1796397351126": {
+    "2796397351126": {
       "number": "4.0.10",
       "type": "alpha",
       "appimage-amd64": "https://github.com/nerotvlive/nex-app/releases/download/v4.0.10/NEX-App-4.0.10-linux-x64.AppImage",
