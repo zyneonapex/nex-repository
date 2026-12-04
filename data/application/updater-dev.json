@@ -1,0 +1,19 @@
+{
+  "channels": [
+    "stable",
+    "unstable"
+  ],
+  "stable": {
+    "latest": "1796403575192"
+  },
+  "unstable": {
+    "latest": "1796403575192"
+  },
+  "versions": {
+    "1796403575192": {
+      "number": "4.0.10",
+      "type": "alpha",
+      "exe-amd64": "https://b.nerotv.live/NEX-App-4.0.10-windows-x64-installer.exe"
+    }
+  }
+}
