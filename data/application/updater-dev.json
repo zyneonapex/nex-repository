@@ -4,13 +4,13 @@
     "unstable"
   ],
   "stable": {
-    "latest": "1796403575192"
+    "latest": "1796404373493"
   },
   "unstable": {
-    "latest": "1796403575192"
+    "latest": "1796404373493"
   },
   "versions": {
-    "1796403575192": {
+    "1796404373493": {
       "number": "4.0.10",
       "type": "alpha",
       "exe-amd64": "https://b.nerotv.live/NEX-App-4.0.10-windows-x64-installer.exe"
