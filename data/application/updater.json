@@ -4,12 +4,35 @@
     "unstable"
   ],
   "stable": {
-    "latest": "1796394749233"
+    "latest": "1796401411492"
   },
   "unstable": {
-    "latest": "1796394749233"
+    "latest": "1796401411492"
   },
   "versions": {
+    "1796401411492": {
+      "number": "4.0.10",
+      "type": "alpha",
+      "appimage-amd64": "https://github.com/nerotvlive/nex-app/releases/download/v4.0.10/NEX-App-4.0.10-linux-x64.AppImage",
+      "appimage-arm64": "https://github.com/nerotvlive/nex-app/releases/download/v4.0.10/NEX-App-4.0.10-linux-arm64.AppImage",
+      "deb-amd64": "https://github.com/nerotvlive/nex-app/releases/download/v4.0.10/NEX-App-4.0.10-linux-x64-installer.deb",
+      "deb-arm64": "https://github.com/nerotvlive/nex-app/releases/download/v4.0.10/NEX-App-4.0.10-linux-arm64-installer.deb",
+      "dmg-amd64": "https://github.com/nerotvlive/nex-app/releases/download/v4.0.10/NEX-App-4.0.10-macos-x64-installer.dmg",
+      "dmg-arm64": "https://github.com/nerotvlive/nex-app/releases/download/v4.0.10/NEX-App-4.0.10-macos-arm64-installer.dmg",
+      "exe-amd64": "https://github.com/nerotvlive/nex-app/releases/download/v4.0.10/NEX-App-4.0.10-windows-x64-installer.exe",
+      "exe-arm64": "https://github.com/nerotvlive/nex-app/releases/download/v4.0.10/NEX-App-4.0.10-windows-arm64-installer.exe",
+      "flatpak-amd64": "https://github.com/nerotvlive/nex-app/releases/download/v4.0.10/NEX-App-4.0.10-linux-x64.flatpak",
+      "flatpak-arm64": "https://github.com/nerotvlive/nex-app/releases/download/v4.0.10/NEX-App-4.0.10-linux-arm64.flatpak",
+      "jar": "https://github.com/nerotvlive/nex-app/releases/download/v4.0.10/NEX-App-4.0.10.jar",
+      "pkg-amd64": "https://github.com/nerotvlive/nex-app/releases/download/v4.0.10/NEX-App-4.0.10-macos-x64-installer.pkg",
+      "pkg-arm64": "https://github.com/nerotvlive/nex-app/releases/download/v4.0.10/NEX-App-4.0.10-macos-arm64-installer.pkg",
+      "rpm-amd64": "https://github.com/nerotvlive/nex-app/releases/download/v4.0.10/NEX-App-4.0.10-linux-x64-installer.rpm",
+      "rpm-arm64": "https://github.com/nerotvlive/nex-app/releases/download/v4.0.10/NEX-App-4.0.10-linux-arm64-installer.rpm",
+      "tar-amd64": "https://github.com/nerotvlive/nex-app/releases/download/v4.0.10/NEX-App-4.0.10-linux-x64.tar.gz",
+      "tar-arm64": "https://github.com/nerotvlive/nex-app/releases/download/v4.0.10/NEX-App-4.0.10-linux-arm64.tar.gz",
+      "zip-amd64": "https://github.com/nerotvlive/nex-app/releases/download/v4.0.10/NEX-App-4.0.10-windows-x64.zip",
+      "zip-arm64": "https://github.com/nerotvlive/nex-app/releases/download/v4.0.10/NEX-App-4.0.10-windows-arm64.zip"
+    },
     "1796394749233": {
       "number": "4.0.9",
       "type": "alpha",
