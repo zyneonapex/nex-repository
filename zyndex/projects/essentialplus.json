@@ -19,6 +19,22 @@
   },
   "legacyIds" : [ "official/essentialplus/latest", "official/essentialplus/beta", "official/essentialplus/vulkan", "official/essentialplus/26.4", "official/essentialplus/26.3", "official/essentialplus/26.2", "official/essentialplus/26.1", "official/essentialplus/1.21", "official/essentialplus/1.20", "official/essentialplus/1.19", "official/essentialplus/1.18", "official/essentialplus/1.17", "official/essentialplus/1.16" ],
   "versions" : [ {
+    "id" : "2.7.2-26.4.1-fabric",
+    "version" : "2.7.2",
+    "versionType" : "RELEASE",
+    "type" : "MOD_PACK",
+    "published" : "2026-12-22T13:43:57.416Z",
+    "changelog" : "Initial 26.4.1 release of Essential+",
+    "gameVersions" : [ "26.4.1" ],
+    "modLoaders" : [ "FABRIC" ],
+    "modLoaderVersions" : [ "0.20.1" ],
+    "downloadUrl" : "https://github.com/zyneonapex/nex-repository/releases/download/essentialplus-2.7.2-26.4.1/essentialplus-2.7.2-26.4.1.nexpack",
+    "fileName" : "essentialplus-2.7.2-26.4.1.nexpack",
+    "fileHash" : "2234da27be335c8c53416e136fed77a143d48785",
+    "fileHashAlgorithm" : "SHA-1",
+    "fileSize" : 214551,
+    "archiveFormat" : "nexpack"
+  }, {
     "id" : "2.6.0-26.4-fabric",
     "version" : "2.6.0",
     "versionType" : "RELEASE",
