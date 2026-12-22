@@ -1,0 +1,50 @@
+{
+  "formatVersion": 2,
+  "id": "nex",
+  "title": "NEX",
+  "owner": "Zyneon Studios",
+  "updated": "2026-12-22T11:31:05.746Z",
+  "resources": [
+    {
+      "id": "essentialplus",
+      "slug": "essentialplus",
+      "title": "Essential+ 26.4.1",
+      "summary": "Essential+ allows you to play Minecraft with more FPS, shaders, texture features and much more optimized. You can also easily invite friends to your worlds and play together!",
+      "owner": "Zyneon Apex",
+      "type": "MOD_PACK",
+      "additionalTags": [
+        "performance",
+        "essential",
+        "essentialplus",
+        "optimization"
+      ],
+      "style": {},
+      "environment": "CLIENT_ONLY",
+      "hidden": false,
+      "project": "projects/essentialplus.json",
+      "gameVersions": [
+        "26.4.1"
+      ],
+      "modLoaders": [
+        "FABRIC"
+      ],
+      "latestVersion": "2.7.0",
+      "updated": "2026-12-22T11:31:05.743Z",
+      "legacyIds": [
+        "official/essentialplus/latest",
+        "official/essentialplus/beta",
+        "official/essentialplus/vulkan",
+        "official/essentialplus/26.4",
+        "official/essentialplus/26.3",
+        "official/essentialplus/26.2",
+        "official/essentialplus/26.1",
+        "official/essentialplus/1.21",
+        "official/essentialplus/1.20",
+        "official/essentialplus/1.19",
+        "official/essentialplus/1.18",
+        "official/essentialplus/1.17",
+        "official/essentialplus/1.16"
+      ]
+    }
+  ]
+}
