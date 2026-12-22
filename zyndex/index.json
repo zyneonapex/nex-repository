@@ -2,8 +2,8 @@
   "formatVersion" : 2,
   "id" : "nex",
   "title" : "NEX",
-  "owner" : "Zyneon Studios",
-  "updated" : "2026-12-22T12:35:03.977Z",
+  "owner" : "Zyneon Apex",
+  "updated" : "2026-12-22T12:36:28.653Z",
   "resources" : [ {
     "id" : "essentialplus",
     "slug" : "essentialplus",
@@ -13,10 +13,10 @@
     "type" : "MOD_PACK",
     "additionalTags" : [ "performance", "essential", "essentialplus", "optimization" ],
     "style" : {
-      "backgroundUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus/background.webp",
       "iconUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus/icon.webp",
       "logoUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus/logo.webp",
-      "thumbnailUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus/thumbnail.webp"
+      "thumbnailUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus/thumbnail.webp",
+      "backgroundUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus/background.webp"
     },
     "environment" : "CLIENT_ONLY",
     "hidden" : false,

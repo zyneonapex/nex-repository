@@ -6,16 +6,16 @@
   "summary" : "Essential+ allows you to play Minecraft with more FPS, shaders, texture features and much more optimized. You can also easily invite friends to your worlds and play together!",
   "description" : "#### Essential+\nEssential+ is an optimization and quality of life enhancement Minecraft client built around the famous Essential mod based on the Fabric modloader.<br>\nIt supports free world hosting, contains the Essential chat, friends, and cosmetics system.<br>\nThe modpack is easy to customize and expand. However, there are also themed, pre-made versions available, such as Essential+ Exploration.<br>\n\n- - -\n\n\n##### Performance & Enhancements\nBeautiful graphics with super performance combined with many QoL features.<br>\nThis pack is faster than the famous game clients and relies on modern performance mods like Sodium.<br>\nEssential+ offers support for most of the OptiFine features like shaders, connected textures, zoom and GUI such as entity stuff.<br>\n\n\n- - -\n\n\n##### Free world hosting\nHost your Minecraft world for free, invite your friends, and play together, in just a few clicks!<br>\n<iframe width=\"640\" height=\"360\" src=\"https://www.youtube.com/embed/dkjQ9yp-BHw?si=umkUSJZNyTEFPsRO\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe><br>\n\n- - -\n\n\n##### Connect with friends\nStay connected with your friends, all inside of Minecraft.<br>\nChat, create groups, share pictures, and send invites to worlds and servers.<br>\n<br>\n<img width=\"640\" height=\"360\" src=\"https://www.wolkenspeicher.cloud/index.php/s/PiKmnYPW5R8ZYAq/download\"><br>\n\n- - -\n\n##### Essential cosmetics\nPlay in style with unique outfits and cosmetics, the in-game skin manager, and expressive emotes.<br>\n<br>\n<img width=\"640\" height=\"360\" src=\"https://www.wolkenspeicher.cloud/index.php/s/QkYCegGRH2dmPRc/download\"><br>\n\n- - -\n\n##### And more\nSave time and effort using Essential’s powerful capabilities and the performance optimization of Essential+.<br>\n<br>\n<img width=\"640\" height=\"360\" src=\"https://www.wolkenspeicher.cloud/index.php/s/3xe2kwagFsYoGSr/download\"><br>",
   "owner" : "Zyneon Apex",
-  "contributors" : [ ],
+  "contributors" : [ "nerotvlive" ],
   "additionalTags" : [ "performance", "essential", "essentialplus", "optimization" ],
   "environment" : "CLIENT_ONLY",
   "type" : "MOD_PACK",
   "hidden" : false,
   "style" : {
-    "backgroundUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus/background.webp",
     "iconUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus/icon.webp",
     "logoUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus/logo.webp",
-    "thumbnailUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus/thumbnail.webp"
+    "thumbnailUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus/thumbnail.webp",
+    "backgroundUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus/background.webp"
   },
   "legacyIds" : [ "official/essentialplus/latest", "official/essentialplus/beta", "official/essentialplus/vulkan", "official/essentialplus/26.4", "official/essentialplus/26.3", "official/essentialplus/26.2", "official/essentialplus/26.1", "official/essentialplus/1.21", "official/essentialplus/1.20", "official/essentialplus/1.19", "official/essentialplus/1.18", "official/essentialplus/1.17", "official/essentialplus/1.16" ],
   "versions" : [ {
