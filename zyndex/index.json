@@ -3,7 +3,7 @@
   "id" : "nex",
   "title" : "NEX",
   "owner" : "Zyneon Apex",
-  "updated" : "2026-12-22T13:58:48.595Z",
+  "updated" : "2026-12-22T14:08:16.547Z",
   "resources" : [ {
     "id" : "essentialplus",
     "slug" : "essentialplus",
@@ -43,10 +43,10 @@
     "environment" : "CLIENT_ONLY",
     "hidden" : false,
     "project" : "projects/essentialplus-exploration.json",
-    "gameVersions" : [ "26.4" ],
+    "gameVersions" : [ "26.4.1", "26.4" ],
     "modLoaders" : [ "FABRIC" ],
-    "latestVersion" : "2.6.0",
-    "updated" : "2026-12-22T13:58:12.034Z",
+    "latestVersion" : "2.7.2",
+    "updated" : "2026-12-22T14:08:03.336Z",
     "legacyIds" : [ "official/essentialplus/exploration" ]
   } ]
 }

@@ -19,6 +19,22 @@
   },
   "legacyIds" : [ "official/essentialplus/exploration" ],
   "versions" : [ {
+    "id" : "2.7.2-26.4.1-fabric",
+    "version" : "2.7.2",
+    "versionType" : "RELEASE",
+    "type" : "MOD_PACK",
+    "published" : "2026-12-22T14:08:03.336Z",
+    "changelog" : "Essential+ Exploration Update for MC26.4.1",
+    "gameVersions" : [ "26.4.1" ],
+    "modLoaders" : [ "FABRIC" ],
+    "modLoaderVersions" : [ "0.20.1" ],
+    "downloadUrl" : "https://github.com/zyneonapex/nex-repository/releases/download/essentialplus-exploration-2.7.2-26.4.1/essentialplus-exploration-2.7.2-26.4.1.nexpack",
+    "fileName" : "essentialplus-exploration-2.7.2-26.4.1.nexpack",
+    "fileHash" : "9ea345fe606a225037dd0518562522a69b43774f",
+    "fileHashAlgorithm" : "SHA-1",
+    "fileSize" : 247438,
+    "archiveFormat" : "nexpack"
+  }, {
     "id" : "2.6.0-26.4-fabric",
     "version" : "2.6.0",
     "versionType" : "RELEASE",
