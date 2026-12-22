@@ -15,7 +15,7 @@
     "backgroundUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus/background.webp",
     "iconUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus/icon.webp",
     "logoUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus/logo.webp",
-    "thumbnailUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus/thumbnail.webp"
+    "thumbnailUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus/icon.webp"
   },
   "legacyIds" : [ "official/essentialplus/latest", "official/essentialplus/beta", "official/essentialplus/vulkan", "official/essentialplus/26.4", "official/essentialplus/26.3", "official/essentialplus/26.2", "official/essentialplus/26.1", "official/essentialplus/1.21", "official/essentialplus/1.20", "official/essentialplus/1.19", "official/essentialplus/1.18", "official/essentialplus/1.17", "official/essentialplus/1.16" ],
   "versions" : [ {
