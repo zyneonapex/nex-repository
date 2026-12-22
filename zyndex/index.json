@@ -3,7 +3,7 @@
   "id": "nex",
   "title": "NEX",
   "owner": "Zyneon Studios",
-  "updated": "2026-12-22T11:31:05.746Z",
+  "updated": "2026-12-22T11:34:43.255Z",
   "resources": [
     {
       "id": "essentialplus",
@@ -18,7 +18,12 @@
         "essentialplus",
         "optimization"
       ],
-      "style": {},
+      "style": {
+        "backgroundUrl": "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus/background.webp",
+        "iconUrl": "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus/icon.webp",
+        "logoUrl": "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus/logo.webp",
+        "thumbnailUrl": "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus/thumbnail.webp"
+      },
       "environment": "CLIENT_ONLY",
       "hidden": false,
       "project": "projects/essentialplus.json",

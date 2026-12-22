@@ -16,7 +16,12 @@
   "environment": "CLIENT_ONLY",
   "type": "MOD_PACK",
   "hidden": false,
-  "style": {},
+  "style": {
+    "backgroundUrl": "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus/background.webp",
+    "iconUrl": "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus/icon.webp",
+    "logoUrl": "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus/logo.webp",
+    "thumbnailUrl": "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus/thumbnail.webp"
+  },
   "legacyIds": [
     "official/essentialplus/latest",
     "official/essentialplus/beta",
