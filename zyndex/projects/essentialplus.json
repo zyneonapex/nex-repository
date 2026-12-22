@@ -19,6 +19,22 @@
   },
   "legacyIds" : [ "official/essentialplus/latest", "official/essentialplus/beta", "official/essentialplus/vulkan", "official/essentialplus/26.4", "official/essentialplus/26.3", "official/essentialplus/26.2", "official/essentialplus/26.1", "official/essentialplus/1.21", "official/essentialplus/1.20", "official/essentialplus/1.19", "official/essentialplus/1.18", "official/essentialplus/1.17", "official/essentialplus/1.16" ],
   "versions" : [ {
+    "id" : "2.3.0-f1-26.1.2-fabric",
+    "version" : "2.3.0-f1",
+    "versionType" : "RELEASE",
+    "type" : "MOD_PACK",
+    "published" : "2026-12-22T13:29:31.654Z",
+    "changelog" : "Initial 26.1.2 Release of Essential+ for the NEX App 4",
+    "gameVersions" : [ "26.1.2" ],
+    "modLoaders" : [ "FABRIC" ],
+    "modLoaderVersions" : [ "0.19.1" ],
+    "downloadUrl" : "https://github.com/zyneonapex/nex-repository/releases/download/essentialplus-2.3.0-f1-26.1.2/essentialplus-2.3.0-f1-26.1.2.nexpack",
+    "fileName" : "essentialplus-2.3.0-f1-26.1.2.nexpack",
+    "fileHash" : "72594eb688da81dc1ad133c07b8546c1138cef79",
+    "fileHashAlgorithm" : "SHA-1",
+    "fileSize" : 344197,
+    "archiveFormat" : "nexpack"
+  }, {
     "id" : "2.0.0-f4-1.21.11-fabric",
     "version" : "2.0.0-f4",
     "versionType" : "RELEASE",
