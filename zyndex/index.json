@@ -3,7 +3,7 @@
   "id" : "nex",
   "title" : "NEX",
   "owner" : "Zyneon Apex",
-  "updated" : "2026-12-25T21:00:16.568Z",
+  "updated" : "2026-12-25T21:00:51.374Z",
   "resources" : [ {
     "id" : "essentialplus",
     "slug" : "essentialplus",
@@ -57,13 +57,13 @@
     "type" : "MOD_PACK",
     "additionalTags" : [ "exploration", "quality-of-life", "qol", "optimization", "performance", "essential", "essentialplus" ],
     "style" : {
-      "iconUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus-exploration/icon.webp",
-      "thumbnailUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus-exploration/thumbnail.webp",
       "logoUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus-exploration/logo.webp",
-      "backgroundUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus-exploration/background.webp"
+      "thumbnailUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus-exploration/thumbnail.webp",
+      "backgroundUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus-exploration/background.webp",
+      "iconUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus-exploration/icon.webp"
     },
     "environment" : "CLIENT_ONLY",
-    "hidden" : false,
+    "hidden" : true,
     "project" : "projects/test.json",
     "gameVersions" : [ "26.4.1" ],
     "modLoaders" : [ "FABRIC" ],

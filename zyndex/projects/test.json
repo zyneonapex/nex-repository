@@ -10,12 +10,12 @@
   "additionalTags" : [ "exploration", "quality-of-life", "qol", "optimization", "performance", "essential", "essentialplus" ],
   "environment" : "CLIENT_ONLY",
   "type" : "MOD_PACK",
-  "hidden" : false,
+  "hidden" : true,
   "style" : {
-    "iconUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus-exploration/icon.webp",
-    "thumbnailUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus-exploration/thumbnail.webp",
     "logoUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus-exploration/logo.webp",
-    "backgroundUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus-exploration/background.webp"
+    "thumbnailUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus-exploration/thumbnail.webp",
+    "backgroundUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus-exploration/background.webp",
+    "iconUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus-exploration/icon.webp"
   },
   "legacyIds" : [ ],
   "versions" : [ {
