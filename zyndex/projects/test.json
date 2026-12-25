@@ -1,0 +1,40 @@
+{
+  "formatVersion" : 2,
+  "id" : "test",
+  "slug" : "test",
+  "title" : "test",
+  "summary" : "Essential+ allows you to play Minecraft with more FPS, shaders, texture features and much more optimized. You can also easily invite friends to your worlds and play together!",
+  "description" : "#### Essential+\nEssential+ is an optimization and quality of life enhancement Minecraft client built around the famous Essential mod based on the Fabric modloader.<br>\nIt supports free world hosting, contains the Essential chat, friends, and cosmetics system.<br>\nThe modpack is easy to customize and expand. However, there are also themed, pre-made versions available, such as Essential+ Exploration.<br>\n\n- - -\n\n\n##### Warning for Competitive Servers (Ban Risk!)\nIf you plan to play on PvP servers, use Essential+ Latest or one of the version-specific variants.<br>\nDo not use Exploration, as we have quality-of-life mods related to inventory management and the minimap that may be prohibited on PvP servers.<br>\nUsing Essential+ Exploration on public servers is at your own risk and responsibility.\n\n- - -\n\n\n##### Focus on Exploration\nThis is the \"Exploration Variant\" of Essential+.<br>\nEssential+ Exploration focuses on optimizations driven by new auditory and visual content to make the world more immersive.<br>\nDespite these changes, the game itself remains vanilla.<br>\n<strong>Nevertheless, Essential+ contains Exploration Mods which may be banned on PvP servers.</strong>\n\n- - -\n\n\n##### Performance & Enhancements\nBeautiful graphics with super performance combined with many QoL features.<br>\nThis pack is faster than the famous game clients and relies on modern performance mods like Sodium.<br>\nEssential+ offers support for most of the OptiFine features like shaders, connected textures, zoom and GUI such as entity stuff.<br>\n\n\n- - -\n\n\n##### Free world hosting\nHost your Minecraft world for free, invite your friends, and play together, in just a few clicks!<br>\n<iframe width=\"640\" height=\"360\" src=\"https://www.youtube.com/embed/dkjQ9yp-BHw?si=umkUSJZNyTEFPsRO\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe><br>\n\n- - -\n\n\n##### Connect with friends\nStay connected with your friends, all inside of Minecraft.<br>\nChat, create groups, share pictures, and send invites to worlds and servers.<br>\n<br>\n<img width=\"640\" height=\"360\" src=\"https://cdn.modrinth.com/data/cached_images/9e6412cf8d4acb5a367c28caea523ec90ea2e16a.png\"><br>\n\n- - -\n\n##### Essential cosmetics\nPlay in style with unique outfits and cosmetics, the in-game skin manager, and expressive emotes.<br>\n<br>\n<img width=\"640\" height=\"360\" src=\"https://cdn.modrinth.com/data/cached_images/12ea690ce70b9a881912a8b0818685e4b69a7024.png\"><br>\n\n- - -\n\n##### And more\nSave time and effort using Essential’s powerful capabilities and the performance optimization of Essential+.<br>\n<br>\n<img width=\"640\" height=\"360\" src=\"https://cdn.modrinth.com/data/cached_images/ce08722ffe609741018a6db6a835e28f6620f01d.png\"><br>",
+  "owner" : "Zyneon Apex",
+  "contributors" : [ "nerotvlive" ],
+  "additionalTags" : [ "exploration", "quality-of-life", "qol", "optimization", "performance", "essential", "essentialplus" ],
+  "environment" : "CLIENT_ONLY",
+  "type" : "MOD_PACK",
+  "hidden" : false,
+  "style" : {
+    "iconUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus-exploration/icon.webp",
+    "thumbnailUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus-exploration/thumbnail.webp",
+    "logoUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus-exploration/logo.webp",
+    "backgroundUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus-exploration/background.webp"
+  },
+  "legacyIds" : [ ],
+  "versions" : [ {
+    "id" : "2.7.2-26.4.1-fabric",
+    "version" : "2.7.2",
+    "versionType" : "RELEASE",
+    "type" : "MOD_PACK",
+    "published" : "2026-12-25T20:59:58.102Z",
+    "changelog" : "",
+    "gameVersions" : [ "26.4.1" ],
+    "modLoaders" : [ "FABRIC" ],
+    "modLoaderVersions" : [ "0.20.1" ],
+    "downloadUrl" : "https://github.com/zyneonapex/nex-repository/releases/download/test-2.7.2-26.4.1/test-2.7.2-26.4.1.nexpack",
+    "fileName" : "test-2.7.2-26.4.1.nexpack",
+    "fileHash" : "61fc602f1986e643d0cef57882b680781466dd64",
+    "fileHashAlgorithm" : "SHA-1",
+    "fileSize" : 2924810,
+    "archiveFormat" : "nexpack"
+  } ],
+  "betaVersions" : [ ],
+  "alphaVersions" : [ ]
+}
