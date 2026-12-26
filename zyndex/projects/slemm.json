@@ -4,7 +4,7 @@
   "slug" : "slemm",
   "title" : "Ich speichere alles in Config Dateien",
   "summary" : "API.doNothing();",
-  "description" : "package com.zyneonstudios.apex.nexapp.utils;\n\npublic class API {\n\n    public static void doNothing() {\n        \n    }\n}",
+  "description" : "```\npackage com.zyneonstudios.apex.nexapp.utils;\n\npublic class API {\n\n    public static void doNothing() {\n        \n    }\n}\n```",
   "owner" : "Anonymous",
   "contributors" : [ ],
   "additionalTags" : [ ],
