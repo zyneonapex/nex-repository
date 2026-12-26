@@ -3,7 +3,7 @@
   "id" : "nex",
   "title" : "NEX",
   "owner" : "Zyneon Apex",
-  "updated" : "2026-12-26T22:31:26.892Z",
+  "updated" : "2026-12-26T22:31:41.864Z",
   "resources" : [ {
     "id" : "essentialplus",
     "slug" : "essentialplus",
@@ -58,12 +58,12 @@
     "additionalTags" : [ ],
     "style" : { },
     "environment" : "CLIENT_ONLY",
-    "hidden" : false,
+    "hidden" : true,
     "project" : "projects/slemm.json",
     "gameVersions" : [ "26.4.1" ],
     "modLoaders" : [ "VANILLA" ],
     "latestVersion" : "1.0",
     "updated" : "2026-12-26T22:31:12.866Z",
-    "legacyIds" : [ ]
+    "legacyIds" : [ "slemm" ]
   } ]
 }

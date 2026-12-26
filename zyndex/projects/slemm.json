@@ -10,9 +10,9 @@
   "additionalTags" : [ ],
   "environment" : "CLIENT_ONLY",
   "type" : "MOD_PACK",
-  "hidden" : false,
+  "hidden" : true,
   "style" : { },
-  "legacyIds" : [ ],
+  "legacyIds" : [ "slemm" ],
   "versions" : [ {
     "id" : "1.0-26.4.1-vanilla",
     "version" : "1.0",
