@@ -3,7 +3,7 @@
   "id" : "nex",
   "title" : "NEX",
   "owner" : "Zyneon Apex",
-  "updated" : "2026-12-25T21:00:51.374Z",
+  "updated" : "2026-12-26T22:30:40.607Z",
   "resources" : [ {
     "id" : "essentialplus",
     "slug" : "essentialplus",
@@ -48,27 +48,5 @@
     "latestVersion" : "2.7.2",
     "updated" : "2026-12-22T14:08:03.336Z",
     "legacyIds" : [ "official/essentialplus/exploration" ]
-  }, {
-    "id" : "test",
-    "slug" : "test",
-    "title" : "test",
-    "summary" : "Essential+ allows you to play Minecraft with more FPS, shaders, texture features and much more optimized. You can also easily invite friends to your worlds and play together!",
-    "owner" : "Zyneon Apex",
-    "type" : "MOD_PACK",
-    "additionalTags" : [ "exploration", "quality-of-life", "qol", "optimization", "performance", "essential", "essentialplus" ],
-    "style" : {
-      "logoUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus-exploration/logo.webp",
-      "thumbnailUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus-exploration/thumbnail.webp",
-      "backgroundUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus-exploration/background.webp",
-      "iconUrl" : "https://zyneonapex.github.io/nex-repository/zyndex/images/essentialplus-exploration/icon.webp"
-    },
-    "environment" : "CLIENT_ONLY",
-    "hidden" : true,
-    "project" : "projects/test.json",
-    "gameVersions" : [ "26.4.1" ],
-    "modLoaders" : [ "FABRIC" ],
-    "latestVersion" : "2.7.2",
-    "updated" : "2026-12-25T20:59:58.102Z",
-    "legacyIds" : [ ]
   } ]
 }
